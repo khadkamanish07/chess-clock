@@ -1,0 +1,9 @@
+TODO: Gradle build file for Spring Boot
+
+Fill In
+- [ ] Spring Boot plugin and Java toolchain
+- [ ] dependencies (web, validation, test)
+- [ ] test configuration
+
+Notes
+- Keep dependency list minimal first.

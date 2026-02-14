@@ -1,0 +1,10 @@
+TODO: TypeScript configuration
+
+Fill In
+- [ ] compiler target and libs
+- [ ] strict mode options
+- [ ] module resolution for Vite
+- [ ] include/exclude paths
+
+Notes
+- Start with strict settings to avoid rework later.

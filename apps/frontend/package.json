@@ -1,0 +1,12 @@
+TODO: frontend package manifest
+
+Fill In
+- [ ] name
+- [ ] version
+- [ ] scripts (dev, build, preview, test)
+- [ ] dependencies (react, react-dom, router)
+- [ ] devDependencies (vite, typescript, tooling)
+
+Notes
+- Keep scripts simple first.
+- Add test/lint scripts when initial app is stable.

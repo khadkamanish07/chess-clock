@@ -1,0 +1,10 @@
+TODO: Spring Boot application config
+
+Fill In
+- [ ] server port
+- [ ] app name
+- [ ] logging defaults
+- [ ] CORS configuration (for local frontend)
+
+Notes
+- Add environment-specific overrides later.
